@@ -17,6 +17,9 @@ debian-cd (3.2.3) UNRELEASED; urgency=medium
      - libgtk-3-0-udeb, libgtk-4-1-udeb, libvte-2.91-0-udeb: unused at the
        moment.
 
+  [ Steve McIntyre ]
+  * Start development for forky
+
  -- Steve McIntyre <93sam@debian.org>  Sat, 26 Jul 2025 13:18:30 +0100
 
 debian-cd (3.2.2) unstable; urgency=medium

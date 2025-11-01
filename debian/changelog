@@ -1,4 +1,4 @@
-debian-cd (3.2.3) UNRELEASED; urgency=medium
+debian-cd (3.2.3) unstable; urgency=medium
 
   [ Steve McIntyre ]
   * Add linux-image-powerpc64le-64k for images - let's see if it fits.

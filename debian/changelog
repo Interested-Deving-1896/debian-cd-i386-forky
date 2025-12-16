@@ -4,6 +4,17 @@ debian-cd (3.2.4) UNRELEASED; urgency=medium
   * Remove complaint about unset variable default_desktop when using a
     mirror without task packages.
 
+  [ Diego Escalante Urrelo ]
+  * Close <li> tags to avoid warnings on some browsers
+
+  [ Daniel Lewart ]
+  * generate_di_list: Handle new Kernel module ABI names and other
+    improvements
+
+  [ Filippo Giunchedi ]
+  * generate_di+k_list: Include systemd-boot alongside grub
+  * generate_di_list match +deb* while scanning for kernel version
+
  -- Steve McIntyre <93sam@debian.org>  Tue, 16 Dec 2025 17:16:51 +0000
 
 debian-cd (3.2.3) unstable; urgency=medium

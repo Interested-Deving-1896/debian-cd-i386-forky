@@ -15,6 +15,9 @@ debian-cd (3.2.4) UNRELEASED; urgency=medium
   * generate_di+k_list: Include systemd-boot alongside grub
   * generate_di_list match +deb* while scanning for kernel version
 
+  [ Steve McIntyre ]
+  * CONF.sh: default to forky/14.0.0
+
  -- Steve McIntyre <93sam@debian.org>  Tue, 16 Dec 2025 17:16:51 +0000
 
 debian-cd (3.2.3) unstable; urgency=medium

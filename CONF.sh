@@ -64,7 +64,7 @@ export BASEDIR=`pwd`
 # export CDNAME=debian
 
 # Building $codename cd set ...
-export CODENAME=bookworm
+export CODENAME=forky
 
 # By default use Debian installer packages from $CODENAME
 if [ -z "$DI_CODENAME" ]; then
@@ -88,7 +88,7 @@ fi
 #export DI_WWW_HOME=default
 
 # Version number, "10.11.0", "11.1.0", "testing", etc
-export DEBVERSION="12.0.0"
+export DEBVERSION="14.0.0"
 
 # Official or non-official set.
 # NOTE: THE "OFFICIAL" DESIGNATION IS ONLY ALLOWED FOR IMAGES AVAILABLE

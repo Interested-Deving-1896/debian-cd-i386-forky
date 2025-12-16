@@ -135,6 +135,8 @@ grub-efi-ia32
 grub-efi-ia32-bin
 grub-efi-ia32-signed
 shim-signed
+systemd-boot
+systemd-boot-efi
 laptop-detect
 libc6-i686
 /* Note that we do not have to include every optimised kernel flavor for
@@ -172,6 +174,9 @@ grub-efi-ia32
 grub-efi-ia32-bin
 grub-efi-ia32-signed
 shim-signed
+systemd-boot
+systemd-boot-efi
+systemd-boot-efi-signed
 laptop-detect
 linux-image-amd64
 linux-headers-amd64
@@ -237,6 +242,8 @@ flash-kernel
 grub-efi
 grub-efi-arm
 grub-efi-arm-bin
+systemd-boot
+systemd-boot-efi
 linux-image-armmp
 linux-image-armmp-lpae
 #endif
@@ -248,6 +255,9 @@ grub-efi-arm64
 grub-efi-arm64-bin
 grub-efi-arm64-signed
 shim-signed
+systemd-boot
+systemd-boot-efi
+systemd-boot-efi-signed
 linux-image-arm64
 #endif
 
@@ -255,6 +265,8 @@ linux-image-arm64
 grub-efi
 grub-efi-riscv64
 grub-efi-riscv64-bin
+systemd-boot
+systemd-boot-efi
 u-boot-efi-dtb
 linux-image-riscv64
 #endif

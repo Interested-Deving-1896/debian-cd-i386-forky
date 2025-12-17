@@ -336,7 +336,7 @@ it will build the image. You'll need to use a special options. You
 have 2 lines of options in CONF.sh as examples.
 
 I've never tested the symlink farm ... it may well generate unusable
-images. Don't use it for ISO images that will used by many users.
+images. Don't use it for ISO images that will be used by many users.
 
 Note that you will also need a patched mkhybrid that does support the
 -F option. Have a look here about it :

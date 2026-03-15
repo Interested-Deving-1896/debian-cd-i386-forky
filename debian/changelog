@@ -17,6 +17,8 @@ debian-cd (3.2.4) UNRELEASED; urgency=medium
 
   [ Steve McIntyre ]
   * CONF.sh: default to forky/14.0.0
+  * data/forky/udeb_exclude: exclude partman-jfs, as suggested in
+    #1036400.
 
  -- Steve McIntyre <93sam@debian.org>  Tue, 16 Dec 2025 17:16:51 +0000
 
